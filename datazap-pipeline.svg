@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-labelledby="title desc">
+  <title id="title">DataZap pipeline illustration</title>
+  <desc id="desc">Applications and databases feed a DataZap pipeline that extracts, transforms, and checks data before delivering it to target systems.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f1f7ff"/><stop offset="1" stop-color="#d9eaff"/></linearGradient>
+    <linearGradient id="core" x2="1" y2="1"><stop stop-color="#173359"/><stop offset="1" stop-color="#245aa2"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#88a8cf" opacity=".22"/></pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l8 4-8 4z" fill="#6799d4"/></marker>
+  </defs>
+  <rect width="680" height="360" rx="24" fill="url(#paper)"/>
+  <rect width="680" height="360" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="#6799d4" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M169 131h28q15 0 15 15v19q0 15 15 15h28"/>
+    <path d="M169 231h28q15 0 15-15v-21q0-15 15-15h28"/>
+    <path d="M425 180h28q15 0 15-15v-19q0-15 15-15h28"/>
+    <path d="M425 180h28q15 0 15 15v21q0 15 15 15h28"/>
+  </g>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <g fill="#fff" stroke="#bed3ee">
+      <rect x="27" y="95" width="142" height="72" rx="15"/><rect x="27" y="195" width="142" height="72" rx="15"/>
+      <rect x="511" y="95" width="142" height="72" rx="15"/><rect x="511" y="195" width="142" height="72" rx="15"/>
+    </g>
+    <g font-size="19" font-weight="650" fill="#173359">
+      <text x="98" y="138">Apps &amp; APIs</text><text x="98" y="238">Databases</text>
+      <text x="582" y="138">Target apps</text><text x="582" y="238">Data stores</text>
+    </g>
+    <rect x="255" y="91" width="170" height="178" rx="21" fill="url(#core)"/>
+    <text x="340" y="133" fill="#fff" font-size="28" font-weight="750">DataZap</text>
+    <g fill="#dbeafe" font-size="17" font-weight="600">
+      <text x="340" y="171">Extract</text><text x="340" y="205">Transform</text><text x="340" y="239">Check &amp; load</text>
+    </g>
+    <g fill="#31577f" font-size="15" font-weight="700" letter-spacing="1.5">
+      <text x="98" y="64">SOURCES</text><text x="582" y="64">DESTINATIONS</text>
+    </g>
+    <text x="340" y="318" fill="#365c86" font-size="15">Example data flow</text>
+  </g>
+</svg>
